@@ -63,3 +63,43 @@ if (q > 0) {
 }
 
 //largest and smallest of three numbers
+let ab = 100;
+let bc = 694;
+let bb = 578;
+let largest, smallest;
+
+if (ab >= bc && ab >= bb) {
+    largest = ab;
+}else if (bc >= ab && bc >= bb) {
+    largest = bc;
+}else{
+    largest = bb;
+}
+
+if (ab <= bc && ab <= bb) {
+    smallest = ab;
+}else if (bc <= ab && bc <= bb) {
+    smallest = bc;
+}else{
+    smallest = bb;
+}
+
+console.log("largest number:", largest);
+console.log("smallest number:", smallest);
+
+// checking leap year
+let year = 2005;
+if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+    console.log("leap Year");
+}else{
+    console.log("not leap year");
+}
+
+//check given string is vowel or consonent
+let vm = "h";
+let vowel = ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U"];
+if (vowel.includes(vm)) {
+    console.log(vm, "it is vowel");
+}else{
+    console.log(vm, "it is not vowel");
+}
