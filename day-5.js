@@ -60,5 +60,18 @@ do{
     count++;
 }while(count <= 15);
 
+//sum of all even numbers
+let N = 0;
+for (let i = 0; i <= 10; i += 2){
+    N = N + i;
+   }
+console.log("SUM OF EVEN NUMBERS", N);
 
+//SUM OF ALL ODD NUMBERS
+let M = 0;
+for (let i = 1; i <= 10; i += 2){
+    M = M + i;
+}
+console.log("sum of odd numbers", M);
 
+//
