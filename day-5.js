@@ -1,0 +1,64 @@
+//loop statements
+//for loop
+
+//print 1 to 100
+for (let i = 0; i <= 100; i++){
+    console.log(i);
+}
+
+//print 100 to 1
+for (let u = 100; u >= 1; u--){
+    console.log(u);
+}
+
+//print all even numbers upto N
+for (let j = 1; j <= 1000; j += 1){
+    if (j % 2 === 0){
+        console.log(j, "it is a even number");
+    }else{
+        console.log(j, "it is a odd");
+    }
+}
+
+//calculate the sum of natural numbers
+let summ = 1;
+for (let o = 0; o <= 20; o++){
+    sum=summ + o;
+    console.log(sum);
+}
+console.log(sum);
+
+//multiplication tables of given numberss
+let range = 10;
+
+for (let number = 2; number <= 19; number++){
+    console.log(number);
+    
+    for (let b = 1;  b <= 20; b++){
+        let result = number * b;
+        console.log(number, "x", b, "=", result);
+    }
+}
+
+//priint 1 to 10 each of the three looping types
+// for loop
+for (let f = 0; f <= 10; f++){
+    console.log(f);
+}
+
+//while loop
+let h = 1;
+while(h <= 15){
+    console.log(h);
+    h++
+}
+
+//do-while loop
+let count = 1;
+do{
+    console.log(count);
+    count++;
+}while(count <= 15);
+
+
+
