@@ -74,4 +74,29 @@ for (let i = 1; i <= 10; i += 2){
 }
 console.log("sum of odd numbers", M);
 
-//
+//print the numbers divisible by both 3 and 5
+for (let i = 1; i <= 50; i++){
+    if (i % 3 === 0 && i % 5 === 0){
+        console.log("numbers divisible by both 3 and 5", i);
+    }
+}
+
+//square of given numbers from 1 to N
+
+let k = 10;
+for (let i = 1; i <= k; i++){
+    sum = i ** 2;
+}
+console.log("Square of given number is:", sum);
+
+//multiplication table from 1 to 10
+let z = 1;
+while (z <= 10){
+    console.log(z);
+    z++
+    for (let s = 1; s <= 10; s++){
+        let result = s * z;
+         console.log(z, "x", s, "=", result);
+    }
+
+}
