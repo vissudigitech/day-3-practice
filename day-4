@@ -1,0 +1,105 @@
+//js data types
+a = "vamshi";
+console.log(typeof a);
+
+b = 462164;
+console.log(typeof b);
+
+c = true;
+console.log(typeof c);
+g = undefined;
+console.log(typeof g);
+
+//typeof operators
+f = [1, 2 ,3, 4];
+console.log(typeof f);
+
+h = {a : 2, b : 4};
+console.log(typeof h);
+
+//Arthematic operators
+let j = 156;
+let k = 7456;
+console.log( j + k, j - k, j * k, j / k, j == k, j === k); 
+
+//Assignment operators
+let score = 75;
+score += 41;
+console.log(score);
+score -= 55;
+console.log(score);
+score *= 68;
+console.log(score);
+score /= 57;
+console.log(score);
+
+//Comparison operators
+const z = "656848";
+
+if (z === "5435") {
+    console.log("true");
+}else{
+    console.log("false");
+}
+
+//number is even or odd
+
+let r = 765
+
+if (r % 2 == 0) {
+    console.log("even");
+}else{
+    console.log("odd");
+}
+
+//check the number is positive or negitive or zero
+let q = 53435
+if (q > 0) {
+    console.log(q, "it is a positive number");
+}else if(q < 0) {
+    console.log(q, "it is a negitive number");
+}else{
+    console.log("it is a Zero");
+}
+
+//largest and smallest of three numbers
+let ab = 100;
+let bc = 694;
+let bb = 578;
+let largest, smallest;
+
+if (ab >= bc && ab >= bb) {
+    largest = ab;
+}else if (bc >= ab && bc >= bb) {
+    largest = bc;
+}else{
+    largest = bb;
+}
+
+if (ab <= bc && ab <= bb) {
+    smallest = ab;
+}else if (bc <= ab && bc <= bb) {
+    smallest = bc;
+}else{
+    smallest = bb;
+}
+
+console.log("largest number:", largest);
+console.log("smallest number:", smallest);
+
+// checking leap year
+let year = 2005;
+if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+    console.log("leap Year");
+}else{
+    console.log("not leap year");
+}
+
+//check given string is vowel or consonent
+let vm = "h";
+let vowel = ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U"];
+if (vowel.includes(vm)) {
+    console.log(vm, "it is vowel");
+}else{
+    console.log(vm, "it is not vowel");
+}
