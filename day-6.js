@@ -1,13 +1,7 @@
 //square pattren,, to print 3 x 3 "*"
-<<<<<<< HEAD
 for (let i = 1; i < 6; i++){
     row = " ";
        for (let j = 1; j <= i; j++){
-=======
-for (let i = 0; i < 3; i++){
-    row = " ";
-       for (let j = 0; j < 3; j++){
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9
         row += " *";
        }
     console.log(row);
@@ -18,11 +12,7 @@ let l = 0;
 while(l <= 4){
     r = " ";
     l++;
-<<<<<<< HEAD
     for (let k = 0; k <= 5 - l; k++){
-=======
-    for (let k = 0; k < 4; k++){
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9
         r += " *";
     }
     console.log(r);
@@ -95,11 +85,7 @@ console.log(isPalandrome ? "its a palandrom": " not a palandrome");
 console.log("\n");
 
 //check the weather it is an armstrong number
-<<<<<<< HEAD
 let num1 = 7794072719;
-=======
-let num1 = 153;
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9
 let temp = num1;
 let count = 0;
 let sum = 0;
@@ -113,11 +99,7 @@ temp = num1;
 
 while(temp > 0){
     let digit = temp % 10;
-<<<<<<< HEAD
     sum = sum +(digit ** count);
-=======
-    sum += digit ** count;
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9
     temp = (temp - digit) / 10;
 }
  if (sum === num1){
@@ -127,7 +109,3 @@ while(temp > 0){
  }
 
 
-<<<<<<< HEAD
-=======
-
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 const rows = 5;
 
 for (let i = 1; i <= rows; i++) {
@@ -10,7 +9,3 @@ for (let i = 1; i <= rows; i++) {
 }
 
 
-=======
-let a = "5" + 10
-console.log
->>>>>>> c9749f29a9a053fa0c04dde94e54b355662286a9
