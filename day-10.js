@@ -69,3 +69,41 @@ let largest = Math.max(...e);
 let smallest = Math.min(...e);
 console.log("largest no :", largest);
 console.log("smallest no :", smallest);
+
+
+////////////////////////////////////////////javascript operaters and objects///////////////////////////////
+//// program to increment and decrement a variable using ++ and -- operators
+let f = 6536;
+console.log(++f);
+let f1 = 65;
+console.log(--f1);
+
+//// program to check whether a number is even or odd using the ternary operator
+let g = 655;
+let result = g % 2 === 0 ? "Even" : "odd"
+console.log(result);
+
+//// program to find the greater of two numbers using the ternary operator.
+let h = [5765, 5448124];
+let result1 = h[0] > h[1] ? h[0] : h[1] 
+console.log("biggest number", result1);
+
+//// simple programs to demonstrate bitwise AND (&), OR (|), XOR (^), and NOT (~) operators.
+const res2 = [5, 1, 4, 6, 8]
+let pjm = [
+  res2[0] & res2[1],
+  res2[1] | res2[4],
+  res2[2] ^ res2[0],
+  ~res2[1],
+];
+console.log(pjm);
+
+////program to demonstrate left shift (<<) and right shift (>>).
+let k = [1, 2, 5];
+let jpm = [
+    k[1] >> k[0],
+    k[1] << k[2]
+];
+console.log(jpm);
+
+////program using the nullish coalescing (??) operator to assign a default value when a variable is null or undefined.
