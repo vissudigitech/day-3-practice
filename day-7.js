@@ -1,7 +1,7 @@
 const { PiNumberSixBold } = require("react-icons/pi");
 
 //largest and smallest digit in a number
-let number = -8948;
+let number = 8948;
 let digit = 0;
 
 largest = 0;
