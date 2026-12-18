@@ -79,4 +79,19 @@ function calandlog(optnumber, ...numbers){
     return highest;
     
 }
-calandlog("maximum check", 65, 5, 85, 90, 91);
+console.log("maximum check", 65, 5, 85, 90, 91);
+
+
+export function addi(){
+  let a = 106;
+  let b = 578;
+  return a + b;
+}
+
+// claculater using import and export functions
+// export function(module.export);
+function suby(a, b) {
+    let c = a - b;
+    return c;
+}
+module.exports = suby;
