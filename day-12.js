@@ -88,10 +88,3 @@ export function addi(){
   return a + b;
 }
 
-// claculater using import and export functions
-// export function(module.export);
-function suby(a, b) {
-    let c = a - b;
-    return c;
-}
-module.exports = suby;
