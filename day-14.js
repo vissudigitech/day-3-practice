@@ -1,5 +1,4 @@
 
-
 //JavaScript program to create a class with a constructor and methods, then create an object using the new keyword and access its properties and methods.
 console.log("create a class with a constructor and method, then create an object using the new keyword and assces it propertys");
 class Car{
@@ -335,3 +334,148 @@ console.log("\n");
 
 // programs to demonstrate the differences between Promise.race() and Promise.any().
 console.log(" programs to demonstrate the differences between Promise.race() and Promise.any()");
+async function allCallBack() {
+    const err1 = new Promise((resolve, reject) => setTimeout(() => reject("Error 1 (100ms)"), 100));
+    const err2 = new Promise((resolve, reject) => setTimeout(() => reject("Error 2 (200ms)"), 200));
+
+    try {
+        await Promise.race([err1, err2]);
+    }catch (error){
+        console.log("Right catch:", error);
+    }
+
+    try{
+        await Promise.any([err1, err2]);
+    }catch (error){
+        console.log("Any catch", error.name);
+        console.log("All errors", error.errors);
+    }
+
+}allCallBack();
+console.log("\n");
+
+// callback-based asynchronous operation into a Promise-based operation.
+console.log(" callback-based asynchronous operation into a Promise-based operation");
+
+function fetchingCallback(id, callback){
+    setTimeout(() => {
+        if (!id){
+            return callback(new Error("id is required "), null);
+        }
+        callback(null, {id, name : "item" + id});
+    }, 1000);
+}
+
+function fetchingdatapromise(id){
+    return new Promise ((resolve, reject) => {
+        fetchingCallback(id,(error, result) => {
+            if (error){
+                return reject(error);
+            }
+            resolve(result);
+        });
+    });
+}
+
+async function run() {
+    try{
+        const data = await fetchingdatapromise(55);
+        console.log(data);
+    }catch (error){
+        console.log(error);
+    }
+    
+}
+run();
+console.log("\n");
+
+// program that handles different types of errors using try...catch
+console.log(" program that handles different types of errors using try...catch");
+
+class Validation extends Error{
+    constructor(message){
+        super(message);
+        this.name = "validation";
+    }
+
+}
+function processUserdata(JsonString){
+    const user = JSON.parse(JsonString);
+
+    if (!user.age || user.age < 18) {
+        throw new Validation("user must be 18 or above");
+    }
+    console.log("Welcome", user.name.toUpperCase());
+}
+function runTime(input){
+    try{
+        processUserdata(input);
+    }catch(error){
+        if (error instanceof SyntaxError){
+            console.error("Invalid json formate", error.message);
+        }else if (error instanceof Validation){
+            console.error("Validation failed occures", error.message);
+        }else if (error instanceof TypeError){
+            console.error("data type missing(name)", error.message);
+        }else{
+            console.error("an known error was occure", error);
+        }
+    } finally{
+        console.log("process attemp is fineshed");
+    }
+}
+
+runTime('{ bad json }');
+runTime('{"name": "Alice", "age": 15}');
+runTime('{"age": 25}');
+runTime('{"name": "Bob", "age": 25}');
+
+console.log("\n");
+
+// program to throw custom errors using the throw statement.
+console.log(" program to throw custom errors using the throw statement");
+class Insufficientfund extends Error{
+    constructor(message){
+        super(message);
+        this.name = "Insufficientfund";
+    }
+}
+
+function withdraw(balance, amount){
+    if (amount <= 0){
+        throw new Error("!!!!!!!!!!!!!!!!!!!!!!you have insufficient balance");
+    }
+    if (amount > balance){
+        throw new Insufficientfund("!!!!!!!!!!!!!!!!!!!!!You have enough balance");
+    }
+    return balance - amount;
+}
+try{
+    console.log("remaing balance", withdraw(500, 900));
+}catch (err){
+    console.log(`${err.name}: ${err.message}`);
+}
+console.log("\n");
+
+//program to handle errors in multiple asynchronous operations using Promises
+console.log(".....................program to handle errors in multiple asynchronous operations using Promises");
+const fetchUser1 = () => Promise.resolve({id : 1, name : "vissu"});
+const fetchOrder1 = () => Promise.reject(new Error("database connction failed"));
+const fetchNotification = () => Promise.resolve(["welcome"])
+
+async function localDashboard() {
+    const result = await Promise.allSettled([
+    fetchUser1(),
+    fetchOrder1(),
+    fetchNotification()
+    ]);
+    result.forEach((result, index) => {
+        if (result.status === "fulfilled"){
+            console.log(`task ${index + 1} sucessed`, result.value);
+        }else{
+            console.log(`taskk ${index + 1} failed`, result.reason.message)
+        }
+
+    });
+    
+}localDashboard();
