@@ -23,10 +23,10 @@ for (let j = 1; j <= 1000; j += 1){
 //calculate the sum of natural numbers
 let summ = 1;
 for (let o = 0; o <= 20; o++){
-    sum=summ + o;
-    console.log(sum);
+    summ = summ + o;
+    console.log(summ);
 }
-console.log(sum);
+console.log(summ);
 
 //multiplication tables of given numberss
 let range = 10;
@@ -54,6 +54,7 @@ while(h <= 15){
 }
 
 //do-while loop
+console.log("do-while")
 let count = 1;
 do{
     console.log(count);
@@ -61,7 +62,7 @@ do{
 }while(count <= 15);
 
 //sum of all even numbers
-let N = 0;
+let N = 100;
 for (let i = 0; i <= 10; i += 2){
     N = N + i;
    }
